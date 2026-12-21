@@ -22,7 +22,7 @@
 
 [+] Web Development
 [+] Programming
-[+] Cybersecurity
+[+] Full Stack
 [+] Open Source
 ```
 </td>
