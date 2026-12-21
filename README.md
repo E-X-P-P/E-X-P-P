@@ -18,7 +18,7 @@ on my way to becoming full stack dev ☕
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=E-X-P-P&bg_color=00000000&color=ffffff&line=ffffff&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=E-X-P-P&bg_color=398F9133&color=ffffff&line=8B000080&point=false&area=true&hide_border=true" alt="activity graph" />
 </p>
 ---
 
