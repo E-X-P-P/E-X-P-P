@@ -1,7 +1,10 @@
-<p align="center">
+<div align="center">
   <img src="banner.jpg"
   width="100%" alt="Banner">
-</p>
+ <h1>Hey, I'm E-X-P-P</h1>
+  <h3>aspiring Full Stack Developer</h3>
+</div>
+
 #  About Me:
 on my way to becoming full stack dev ☕
 
