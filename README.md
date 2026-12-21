@@ -14,7 +14,7 @@
 └─$ whoami
 
 > Aspiring Developer
-> Learning Cybersecurity
+> Learning Web Development
 > Building projects
 
 ┌──(E-X-P-P㉿github)-[~/interests]
@@ -22,7 +22,7 @@
 
 [+] Web Development
 [+] Programming
-[+] Cybersecurity
+[+] Gaming
 [+] Open Source
 ```
 </td>
