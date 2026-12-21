@@ -1,12 +1,36 @@
 <div align="center">
   <img src="banner.jpg"
   width="100%" alt="Banner">
- <h1>Hey, I'm E-X-P-P</h1>
-  <h3>aspiring Full Stack Developer</h3>
 </div>
 
-#  About Me:
-on my way to becoming full stack dev ☕
+<h2>🕷️ About Me</h2>
+
+<table width="100%">
+<tr>
+<td width="60%" valign="middle">
+
+```text
+┌──(E-X-P-P㉿github)-[~/profile]
+└─$ whoami
+
+> Aspiring Developer
+> Learning Cybersecurity
+> Building projects
+
+┌──(E-X-P-P㉿github)-[~/interests]
+└─$ cat interests.txt
+
+[+] Web Development
+[+] Programming
+[+] Cybersecurity
+[+] Open Source
+```
+</td>
+<td width="40%" align="center" valign="middle">
+<img src="pic.jpg" width="280"/>
+</td>
+</tr>
+</table>
 
 
 # 💻 Tech Stack:
