@@ -5,29 +5,15 @@
 
 <h2>🕷️ About Me</h2>
 
+<h2 align="center">🕷️ About Me</h2>
+
 <table width="100%">
 <tr>
-<td width="60%" valign="middle">
-
-```text
-┌──(E-X-P-P㉿github)-[~/profile]
-└─$ whoami
-
-> Aspiring Developer
-> Learning Cybersecurity
-> Building projects
-
-┌──(E-X-P-P㉿github)-[~/interests]
-└─$ cat interests.txt
-
-[+] Web Development
-[+] Programming
-[+] Full Stack
-[+] Open Source
-```
+<td width="65%" align="center">
+<img src="./about.svg" width="100%">
 </td>
-<td width="40%" align="center" valign="middle">
-<img src="pic.jpg" width="280"/>
+<td width="35%" align="center">
+<img src="./pic.jpg" width="100%">
 </td>
 </tr>
 </table>
